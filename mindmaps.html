@@ -7,20 +7,20 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
-<!-- Razorpay Standard Checkout — loaded once, used by the paywall below -->
+
 <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
 
     <meta name="description" content="Neelaxmi The Helper: Official website for free NEET UG & JEE Main study materials, Unacademy DPP, modules, and powerful quiz centers. Join Neelaxmi The Union for daily updates and practice papers.">
     <link rel="canonical" href="https://classupdates.netlify.app/">
 
-    <!-- Open Graph (Social Sharing for WhatsApp/Telegram) -->
+    
     <meta property="og:title" content="Neelaxmi The Helper | NEET & JEE Study Hub">
     <meta property="og:description" content="Access free study materials, modules, and practice quizzes for NEET & JEE. Join Neelaxmi today!">
     <meta property="og:image" content="/pictures /neelaxmi.png">
     <meta property="og:url" content="https://classupdates.netlify.app/">
     <meta property="og:type" content="website">
 
-    <!-- Browser, PWA & App Meta -->
+    
     <meta name="theme-color" content="#0f172a">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -54,7 +54,6 @@
   }
   h1,h2,h3,.brand,.node-text{font-family:'Space Grotesk',sans-serif;}
 
-  /* ---------- Header ---------- */
   header.site{
     background:linear-gradient(135deg,var(--navy),var(--navy-deep));
     color:#fff;
@@ -102,7 +101,6 @@
 
   main{max-width:1120px;margin:0 auto;padding:28px 20px 60px;}
 
-  /* ---------- Hero ---------- */
   .intro{margin-bottom:26px;}
   .intro-eyebrow{
     display:inline-flex;align-items:center;gap:6px;
@@ -124,7 +122,6 @@
   }
   .intro-chip svg{width:13px;height:13px;stroke:var(--teal);flex:none;}
 
-  /* ---------- Filters ---------- */
   .filters{
     display:flex;
     flex-wrap:wrap;
@@ -155,7 +152,6 @@
   .filters .search-wrap input[type="text"]{width:100%;padding-left:34px;}
   .filters select:focus, .filters input:focus{border-color:var(--teal);box-shadow:0 0 0 3px rgba(18,120,111,0.12);background:var(--surface);}
 
-  /* ---------- Chapter grid ---------- */
   .grid{
     display:grid;
     grid-template-columns:repeat(auto-fill,minmax(250px,1fr));
@@ -235,7 +231,6 @@
   }
   .state-msg.error{color:#A5391F;}
 
-  /* ---------- Modal ---------- */
   .modal-overlay{
     position:fixed;inset:0;
     background:rgba(11,23,48,0.55);
@@ -329,7 +324,6 @@
     will-change:transform;
   }
 
-  /* ---------- Node cards ---------- */
   .mm-node{
     position:absolute;
     box-sizing:border-box;
@@ -394,7 +388,6 @@
   .mm-toggle svg{width:11px;height:11px;stroke:currentColor;transition:transform .18s ease;}
   .mm-toggle.expanded svg{transform:rotate(90deg);}
 
-  /* ---------- Floating toolbar ---------- */
   .mm-toolbar{
     position:absolute;
     right:16px;bottom:16px;
@@ -455,7 +448,6 @@
     .zoom-readout{height:34px;min-width:32px;font-size:10px;}
   }
 
-  /* ---------- Chapter icon (card only — modal header icon is .modal-icon, untouched) ---------- */
   .chapter-card .card-icon{
     width:44px;height:44px;
     border-radius:12px;
@@ -477,7 +469,6 @@
   .modal-icon img{width:100%;height:100%;object-fit:cover;}
   .modal-top-titles .titles-text{display:flex;flex-direction:column;gap:2px;min-width:0;}
 
-  /* ---------- Popup background image ---------- */
   .mm-viewport .mm-bg-image{
     position:absolute;inset:0;
     background-size:cover;
@@ -495,7 +486,6 @@
   .mm-canvas{position:relative;z-index:1;}
   .mm-toolbar, .mm-loading, .mm-empty{position:relative;z-index:5;}
 
-  /* ---------- Ownership watermark (tiled, diagonal, 40% visible) ---------- */
   .mm-watermark{
     position:absolute;inset:0;
     z-index:3;
@@ -506,7 +496,6 @@
     background-size:260px 150px;
   }
 
-  /* ---------- Toast ---------- */
   .toast{
     position:fixed;
     left:50%;bottom:26px;
@@ -527,7 +516,6 @@
   .toast.show{opacity:1;transform:translate(-50%,0);}
   .toast svg{width:16px;height:16px;stroke:var(--teal-light);flex:none;}
 
-  /* ---------- Footer ---------- */
   footer.site-footer{
     background:var(--navy-deep);
     color:#C7CEDD;
@@ -566,7 +554,6 @@
   .footer-bottom .legal-links a{color:#9AA6BE;text-decoration:none;}
   .footer-bottom .legal-links a:hover{color:#fff;}
 
-  /* ---------- Telegram promo modal ---------- */
   .tg-overlay{
     position:fixed;inset:0;
     background:rgba(11,23,48,0.6);
@@ -625,9 +612,6 @@
     font-family:'IBM Plex Sans',sans-serif;
   }
 
-  /* =====================================================================
-     PAYWALL — auth chip, locked-card treatment, unlock panel, invoice
-     ===================================================================== */
   .header-right{display:flex;align-items:center;gap:14px;}
   .auth-area{display:flex;align-items:center;gap:8px;}
   .user-chip{
@@ -643,7 +627,6 @@
   }
   .user-chip button:hover{border-color:var(--teal-light);color:#fff;}
 
-  /* Paywall panel (reuses .modal-overlay / .modal-box shell) */
   .paywall-box{max-width:460px;height:auto;max-height:92vh;overflow-y:auto;}
   .pw-body{padding:22px 24px 24px;}
   .pw-chapter-chip{
@@ -739,7 +722,6 @@
   .pw-refund-note svg{width:15px;height:15px;stroke:var(--amber-deep);flex:none;margin-top:1px;}
   .pw-refund-note strong{color:var(--navy);}
 
-  /* Invoice */
   .invoice-box{max-width:440px;height:auto;max-height:92vh;overflow-y:auto;}
   .invoice-body{padding:24px;}
   .invoice-success{
@@ -856,7 +838,7 @@
 
 <div class="toast" id="toast"></div>
 
-<!-- Telegram join promo -->
+
 <div class="tg-overlay" id="tgOverlay">
   <div class="tg-box">
     <button class="tg-close" id="tgClose" aria-label="Close">
@@ -875,7 +857,7 @@
   </div>
 </div>
 
-<!-- Mindmap popup -->
+
 <div class="modal-overlay" id="modalOverlay">
   <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
     <div class="modal-top">
@@ -935,7 +917,7 @@
   </div>
 </div>
 
-<!-- Paywall panel — shown instead of the mindmap for a locked chapter -->
+
 <div class="modal-overlay" id="paywallOverlay">
   <div class="modal-box paywall-box" role="dialog" aria-modal="true" aria-labelledby="pwHeading">
     <div class="modal-top">
@@ -1013,7 +995,7 @@
   </div>
 </div>
 
-<!-- Digital invoice — shown once a purchase / redemption is confirmed -->
+
 <div class="modal-overlay" id="invoiceOverlay">
   <div class="modal-box invoice-box" role="dialog" aria-modal="true" aria-labelledby="invHeading">
     <div class="modal-top">
@@ -1061,17 +1043,9 @@ const FIREBASE_CONFIG = {
 
 };
 const CHAPTERS_COLLECTION = "mindmapChapters";
-// The heavy `tree` payload for each chapter lives in its OWN collection,
-// separate from the public chapter metadata above. Firestore has no
-// field-level read security — only document-level — so the only way to keep
-// a locked chapter's tree out of the network payload for an unauthorized
-// visitor is to store it in a document a denial rule can block outright.
-// See firestore.rules and migrate-tree-data.html for the one-time move.
 const CHAPTER_CONTENT_COLLECTION = "mindmapChapterContent";
 const PRICING_DOC = "config/pricing";
 const FIREBASE_IS_CONFIGURED = FIREBASE_CONFIG.apiKey !== "YOUR_API_KEY";
-// Fallback used only if Firestore is unreachable or unconfigured — kept as an
-// empty array so the app never throws a ReferenceError in that path.
 const DEMO_CHAPTERS = [];
 
 let db = null;
@@ -1115,8 +1089,6 @@ async function setupFirebase() {
     auth = getAuth(app);
     authFns = { GoogleAuthProvider, signInWithPopup, signOut, onAuthStateChanged };
 
-    // Cloud Functions do the parts that must never trust the browser: pricing
-    // the order and verifying the Razorpay signature with the key secret.
     functionsInstance = getFunctions(app);
     httpsCallableFn = httpsCallable;
   } catch (e) {
@@ -1148,9 +1120,6 @@ const shareBtn = document.getElementById("shareBtn");
 const toastEl = document.getElementById("toast");
 let currentShareChapter = null;
 let toastTimer = null;
-/* =========================================================================
-   PAYWALL — auth state, pricing, coupons, company codes, Razorpay, invoice
-   ========================================================================= */
 const authArea = document.getElementById("authArea");
 
 const paywallOverlay = document.getElementById("paywallOverlay");
@@ -1205,7 +1174,6 @@ async function callFunction(name, data) {
   return res.data;
 }
 
-/* ---- auth ---- */
 function renderAuthArea() {
   if (!currentUser) {
     authArea.innerHTML = `<button class="text-btn" id="signInBtn">Sign in</button>`;
@@ -1249,8 +1217,6 @@ function watchPurchaseState(uid) {
     isEnrolled = snap.exists() && snap.data().enrolled === true;
     if (isEnrolled && !wasEnrolled) {
       renderGrid();
-      // A purchase / company-code redemption just landed — if the paywall is
-      // open for the chapter that triggered it, jump straight into it.
       if (paywallOverlay.classList.contains("open") && pendingChapter) {
         closePaywall();
         openMindmap(pendingChapter);
@@ -1271,7 +1237,6 @@ function initAuthListener() {
   });
 }
 
-/* ---- pricing ---- */
 async function loadBasePrice() {
   if (!db) return;
   try {
@@ -1307,7 +1272,6 @@ function updatePaywallSignInGate() {
   pwUnlockForms.style.display = signedIn ? "" : "none";
 }
 
-/* ---- paywall panel ---- */
 function openPaywall(chapter) {
   pendingChapter = chapter;
   appliedCoupon = null;
@@ -1330,7 +1294,6 @@ pwCloseBtn.addEventListener("click", closePaywall);
 paywallOverlay.addEventListener("click", (e) => { if (e.target === paywallOverlay) closePaywall(); });
 pwSignInBtn.addEventListener("click", handleSignIn);
 
-/* ---- coupon: live preview only, never grants access on its own ---- */
 pwCouponApplyBtn.addEventListener("click", async () => {
   const code = pwCouponInput.value.trim().toUpperCase();
   if (!code) return;
@@ -1357,7 +1320,6 @@ pwCouponApplyBtn.addEventListener("click", async () => {
   }
 });
 
-/* ---- company code: single-use Firestore transaction, exactly as specified ---- */
 pwRedeemBtn.addEventListener("click", async () => {
   const code = pwCompanyCodeInput.value.trim();
   if (!code) return;
@@ -1381,9 +1343,6 @@ pwRedeemBtn.addEventListener("click", async () => {
         consumedAt: serverTimestampFn(),
       });
     });
-    // The `grantAccessOnCompanyCodeConsumed` Cloud Function reacts to that
-    // update and writes purchases/{uid}; watchPurchaseState() above picks it
-    // up over the live onSnapshot listener and unlocks the chapter for us.
     setMsg(pwCompanyMsg, "Code accepted — unlocking your access…", true);
   } catch (e) {
     const map = {
@@ -1398,7 +1357,6 @@ pwRedeemBtn.addEventListener("click", async () => {
   }
 });
 
-/* ---- Razorpay checkout ---- */
 let lastInvoice = null;
 
 pwPayBtn.addEventListener("click", async () => {
@@ -1407,8 +1365,6 @@ pwPayBtn.addEventListener("click", async () => {
   const originalLabel = pwPayBtn.innerHTML;
   pwPayBtn.innerHTML = "Preparing checkout…";
   try {
-    // The final, authoritative price is always computed server-side here —
-    // whatever the coupon preview showed above is only a UX hint.
     const order = await callFunction("createOrder", { code: appliedCoupon ? appliedCoupon.code : null });
     const rzp = new window.Razorpay({
       key: order.keyId,
@@ -1441,8 +1397,6 @@ pwPayBtn.addEventListener("click", async () => {
           lastInvoice = result.invoice;
           closePaywall();
           showInvoice(result.invoice);
-          // watchPurchaseState()'s onSnapshot listener flips isEnrolled and
-          // opens `pendingChapter` automatically once purchases/{uid} lands.
         } catch (e) {
           console.warn("Payment verification failed", e);
           showToast("We couldn't confirm that payment. Contact support with your payment ID.");
@@ -1466,7 +1420,6 @@ pwPayBtn.addEventListener("click", async () => {
   }
 });
 
-/* ---- invoice ---- */
 function showInvoice(inv) {
   invMeta.textContent = `Invoice ${inv.invoiceNumber} · ${new Date(inv.issuedAtMillis || Date.now()).toLocaleDateString("en-IN")}`;
   const rows = [
@@ -1507,8 +1460,6 @@ function slugifyTitle(title) {
     .replace(/^-+|-+$/g, "");
 }
 function chapterSlug(chapter) {
-  // Prefer the custom "username" set on the chapter in admin; fall back to a
-  // slug of the title for older chapters that don't have one set yet.
   return slugifyTitle(chapter.slug) || slugifyTitle(chapter.chapterName);
 }
 async function shareCurrentChapter() {
@@ -1527,7 +1478,6 @@ async function shareCurrentChapter() {
       return;
     } catch (e) {
       if (e && e.name === "AbortError") return;
-      // fall through to clipboard copy
     }
   }
   try {
@@ -1547,9 +1497,6 @@ const collapseAllBtn = document.getElementById("collapseAllBtn");
 const expandAllBtnTop = document.getElementById("expandAllBtnTop");
 const collapseAllBtnTop = document.getElementById("collapseAllBtnTop");
 
-/* =========================================================================
-   LOAD CHAPTERS (Firestore, falling back to demo data)
-   ========================================================================= */
 async function loadChapters() {
   await setupFirebase();
   if (db) {
@@ -1581,10 +1528,6 @@ function populateFilterOptions(chapters) {
 }
 
 function chapterOrderKey(c) {
-  // Prefer an explicit numeric `order` field if the admin panel sets one;
-  // otherwise fall back to the first number found in the chapter name
-  // (e.g. "Chapter 3: ..." or "3. ..."), so the grid still lines up 1,2,3…
-  // without requiring a data migration.
   if (typeof c.order === "number") return c.order;
   const m = String(c.chapterName || "").match(/(\d+)/);
   return m ? parseInt(m[1], 10) : Number.POSITIVE_INFINITY;
@@ -1601,9 +1544,6 @@ function renderGrid() {
     (!q || c.chapterName.toLowerCase().includes(q))
   );
 
-  // Fixed, predictable order: the free chapter always leads, then every
-  // other chapter follows in ascending chapter order — never search-relevance
-  // order or whatever order Firestore happened to return.
   filtered.sort((a, b) => {
     const freeA = a.isFree ? 0 : 1;
     const freeB = b.isFree ? 0 : 1;
@@ -1656,29 +1596,12 @@ function renderGrid() {
   });
 }
 
-/* =========================================================================
-   MINDMAP RENDERER
-   =========================================================================
-   Design notes:
-   - Every non-root node starts collapsed, so a tap on any branch reveals only
-     its direct children — never the whole subtree at once ("one by one").
-   - Each depth-1 branch is given its own hue from BRANCH_PALETTE; every node
-     under that branch inherits the same hue, just lighter as depth increases.
-     That's what lets you trace a sub-branch back to its parent branch by
-     color alone.
-   - Expanding a node smoothly pans/zooms ("focuses") the camera onto that
-     node and its newly revealed children, and nodes that stay on screen
-     glide to their new position (a FLIP animation) instead of snapping.
-   ========================================================================= */
 const NODE_WIDTH = 232;
 const H_GAP = 74;
 const V_GAP = 14;
 const MIN_ZOOM = 0.15;
 const MAX_ZOOM = 2.5;
 
-// One base hue (in degrees) per top-level branch. Two of these intentionally
-// echo the site's own teal/amber brand colors; the rest extend the family
-// with hues that stay legible with both white and dark text.
 const BRANCH_PALETTE = [168, 35, 222, 340, 100, 265, 200, 18];
 
 let zoom = 1, panX = 0, panY = 0;
@@ -1733,8 +1656,6 @@ function countAll(node) {
 }
 
 function measureHeights(node) {
-  // Render a hidden probe (with the same chrome as a real card) to measure
-  // wrapped text height at NODE_WIDTH.
   const hasChildren = node.children && node.children.length > 0;
   const probe = document.createElement("div");
   probe.className = "mm-node depth-" + Math.min(node._depth, 3) + (hasChildren ? " has-children" : " leaf");
@@ -1809,7 +1730,6 @@ function buildCanvas() {
   mmLines.setAttribute("width", maxX + 40);
   mmLines.setAttribute("height", maxY + 40);
 
-  // Connector paths, colored to match the child branch they lead into.
   let pathsHTML = "";
   visible.forEach(({ node, depth }) => {
     const collapsed = node._collapsed || !node.children || node.children.length === 0;
@@ -1824,7 +1744,6 @@ function buildCanvas() {
       });
     }
   });
-  // Crossfade the lines instead of snapping them straight to the new layout.
   mmLines.style.transition = "opacity .18s ease";
   mmLines.style.opacity = "0";
   setTimeout(() => {
@@ -1832,7 +1751,6 @@ function buildCanvas() {
     requestAnimationFrame(() => { mmLines.style.opacity = "1"; });
   }, 140);
 
-  // Drop anything that's no longer visible.
   mmCanvas.querySelectorAll(".mm-node, .mm-toggle").forEach(elx => {
     if (!newVisibleIds.has(elx.dataset.id)) elx.remove();
   });
@@ -1909,10 +1827,6 @@ function buildCanvas() {
     }
   });
 
-  // Flush the "before" styles set above in a single reflow, then animate
-  // every moved/new card to its resting state — new cards pop in with a
-  // light stagger, cards that were already open glide (FLIP) to their new
-  // spot instead of jumping.
   void mmCanvas.offsetHeight;
   let enterIndex = 0;
   pendingAnim.forEach(({ el, kind }) => {
@@ -1988,8 +1902,6 @@ function fitToScreenAnimated() {
   animateCamera(targetPanX, targetPanY, targetZoom, 420);
 }
 
-// Smoothly pans/zooms so the given node and its (now visible) children are
-// nicely framed — the "zoom into the branch you just opened" behavior.
 function focusOnNode(node) {
   const kids = (!node._collapsed && node.children) ? node.children : [];
   let minX = node._x, maxX = node._x + NODE_WIDTH;
@@ -2008,8 +1920,6 @@ function focusOnNode(node) {
   const fitScale = Math.min(vpRect.width / boxW, vpRect.height / boxH);
   const targetZoom = Math.max(0.3, Math.min(fitScale, MAX_ZOOM));
 
-  // Bias the framed region toward the left third of the viewport so there's
-  // room on screen for the branch to keep growing to the right.
   const targetScreenX = vpRect.width * 0.38;
   const targetScreenY = vpRect.height * 0.5;
   const worldCenterX = (minX + maxX) / 2;
@@ -2058,15 +1968,11 @@ function collapseAll() {
   setTimeout(fitToScreenAnimated, 40);
 }
 
-/* ---- pan (mouse + touch via Pointer Events) ---- */
 let isPanning = false, lastPX = 0, lastPY = 0;
 const activePointers = new Map();
 let pinchStartDist = 0, pinchStartZoom = 1;
 
 mmViewport.addEventListener("pointerdown", (e) => {
-  // Let toggle buttons, the toolbar, and node cards themselves handle their
-  // own clicks — only empty canvas starts a pan, so a tap on a card is never
-  // mistaken for the start of a drag.
   if (e.target.closest(".mm-toggle, .mm-toolbar, .mm-node")) return;
   stopCameraAnim();
   activePointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
@@ -2144,12 +2050,6 @@ collapseAllBtn.addEventListener("click", collapseAll);
 expandAllBtnTop.addEventListener("click", expandAll);
 collapseAllBtnTop.addEventListener("click", collapseAll);
 
-/* =========================================================================
-   ACCESS GATE — decides whether a click opens the mindmap or the paywall.
-   This is a UX convenience only: the actual security boundary is the
-   Firestore rule on mindmapChapterContent, which denies the read outright
-   for an unauthorized user even if this check were somehow bypassed.
-   ========================================================================= */
 function handleChapterOpen(chapter) {
   if (chapter.isFree || isEnrolled) {
     openMindmap(chapter);
@@ -2158,9 +2058,6 @@ function handleChapterOpen(chapter) {
   }
 }
 
-/* =========================================================================
-   MODAL open / close
-   ========================================================================= */
 async function openMindmap(chapter) {
   modalTitle.textContent = chapter.chapterName;
   modalSub.textContent = `Class ${chapter.className} · ${chapter.unit}`;
@@ -2184,8 +2081,6 @@ async function openMindmap(chapter) {
   overlay.classList.add("open");
   document.body.style.overflow = "hidden";
 
-  // Reflect this chapter in the URL (custom username, not the raw title or
-  // Firestore id) so the popup state is shareable/deep-linkable with a short link.
   currentShareChapter = chapter;
   const url = new URL(window.location.href);
   url.searchParams.set("chapter", chapterSlug(chapter));
@@ -2198,9 +2093,6 @@ async function openMindmap(chapter) {
   lastVisibleIds = new Set();
   stopCameraAnim();
 
-  // The tree lives in its own document (mindmapChapterContent/{id}), never in
-  // the public chapter metadata, so a locked chapter's content is simply
-  // never sent to a browser that isn't authorized to see it.
   let tree = null;
   try {
     const snap = await getDocFn(docFn(db, CHAPTER_CONTENT_COLLECTION, chapter.id));
@@ -2213,8 +2105,6 @@ async function openMindmap(chapter) {
     mmLoading.style.display = "none";
     closeMindmap();
     if (!chapter.isFree && !isEnrolled) {
-      // Defense in depth: Firestore rejected the read because access isn't
-      // authorized after all (e.g. the entitlement expired mid-session).
       openPaywall(chapter);
     } else {
       showToast("Couldn't load this chapter. Please try again.");
@@ -2245,9 +2135,6 @@ overlay.addEventListener("click", (e) => { if (e.target === overlay) closeMindma
 document.addEventListener("keydown", (e) => { if (e.key === "Escape" && overlay.classList.contains("open")) closeMindmap(); });
 window.addEventListener("resize", () => { if (overlay.classList.contains("open")) fitToScreen(); });
 
-/* =========================================================================
-   INIT
-   ========================================================================= */
 classFilter.addEventListener("change", renderGrid);
 unitFilter.addEventListener("change", renderGrid);
 searchFilter.addEventListener("input", renderGrid);
@@ -2266,9 +2153,6 @@ searchFilter.addEventListener("input", renderGrid);
     populateFilterOptions(allChapters);
     renderGrid();
 
-    // Deep link: ?chapter=<username> opens that chapter's mindmap directly
-    // (or its paywall, if it's locked), so a shared link takes the
-    // recipient straight to the right place.
     const sharedSlug = new URLSearchParams(window.location.search).get("chapter");
     if (sharedSlug) {
       const shared = allChapters.find(c => chapterSlug(c) === sharedSlug);
@@ -2279,10 +2163,6 @@ searchFilter.addEventListener("input", renderGrid);
   initTelegramPromo();
 })();
 
-/* =========================================================================
-   TELEGRAM PROMO MODAL — shown to first-time visitors, then re-shown every
-   4 days so returning students keep getting nudged toward the channel.
-   ========================================================================= */
 function initTelegramPromo() {
   const STORAGE_KEY = "neelaxmi_tg_last_shown";
   const FOUR_DAYS_MS = 4 * 24 * 60 * 60 * 1000;
@@ -2307,7 +2187,6 @@ function initTelegramPromo() {
 
   if (shouldShow()) {
     setTimeout(() => {
-      // Don't cover the mindmap popup if a shared link auto-opened it.
       if (overlay.classList.contains("open")) return;
       tgOverlay.classList.add("open");
       markShown();
