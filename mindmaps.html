@@ -670,7 +670,7 @@
     width:15px;height:15px;stroke:var(--muted);pointer-events:none;
   }
   .pw-input-icon input{padding-left:34px;}
-  #pwCouponInput{text-transform:uppercase;} /* company codes may be case-sensitive, so only coupons get this */
+
   .pw-input-row input:focus{border-color:var(--teal);box-shadow:0 0 0 3px rgba(18,120,111,0.12);}
   .pw-input-row button{
     font-family:'IBM Plex Sans',sans-serif;font-weight:600;font-size:13px;
@@ -897,28 +897,14 @@ let getDocsFn = null;
 let collectionFn = null;
 let getDocFn = null;
 let docFn = null;
-let onSnapshotFn = null;
-let runTransactionFn = null;
-let serverTimestampFn = null;
 
-let auth = null;
-let authFns = null;      // { GoogleAuthProvider, signInWithPopup, signOut, onAuthStateChanged }
-let functionsInstance = null;
-let httpsCallableFn = null;
 
 async function setupFirebase() {
   if (!FIREBASE_IS_CONFIGURED) return;
   try {
-    const [
-      { initializeApp },
-      { getFirestore, collection, getDocs, getDoc, doc, onSnapshot, runTransaction, serverTimestamp },
-      { getAuth, GoogleAuthProvider, signInWithPopup, signOut, onAuthStateChanged },
-      { getFunctions, httpsCallable }
-    ] = await Promise.all([
+    const [{ initializeApp }, { getFirestore, collection, getDocs, getDoc, doc }] = await Promise.all([
       import("https://www.gstatic.com/firebasejs/10.13.0/firebase-app.js"),
-      import("https://www.gstatic.com/firebasejs/10.13.0/firebase-firestore.js"),
-      import("https://www.gstatic.com/firebasejs/10.13.0/firebase-auth.js"),
-      import("https://www.gstatic.com/firebasejs/10.13.0/firebase-functions.js")
+      import("https://www.gstatic.com/firebasejs/10.13.0/firebase-firestore.js")
     ]);
     const app = initializeApp(FIREBASE_CONFIG);
     db = getFirestore(app);
@@ -926,15 +912,6 @@ async function setupFirebase() {
     getDocsFn = getDocs;
     getDocFn = getDoc;
     docFn = doc;
-    onSnapshotFn = onSnapshot;
-    runTransactionFn = runTransaction;
-    serverTimestampFn = serverTimestamp;
-
-    auth = getAuth(app);
-    authFns = { GoogleAuthProvider, signInWithPopup, signOut, onAuthStateChanged };
-
-    functionsInstance = getFunctions(app);
-    httpsCallableFn = httpsCallable;
   } catch (e) {
     console.warn("Firebase failed to load — using demo data.", e);
     db = null;
