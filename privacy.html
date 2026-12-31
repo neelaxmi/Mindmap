@@ -39,29 +39,26 @@
   <p class="updated">Applies to NEELAXMI Mindmaps (the "Service").</p>
 
   <div class="box">
-    <p>This policy explains what information NEELAXMI Mindmaps ("we", "us") collects, why, and how it's used. We built this Service to be as lean as possible with data — most of what follows is collected only because a feature genuinely needs it (signing in, unlocking a chapter, generating an invoice).</p>
+    <p>This policy explains what information NEELAXMI Mindmaps ("we", "us") collects, why, and how it is used. All available mind maps are free to access; no payment or purchase is required.</p>
 
     <h2>1. Information we collect</h2>
     <ul>
-      <li><strong>Account information</strong> — when you sign in with Google, we receive your name, email address, and profile photo from Google, via Firebase Authentication.</li>
-      <li><strong>Purchase &amp; entitlement records</strong> — whether you've unlocked full access, which payment or code was used, and the resulting invoice (amount, coupon code if any, payment ID). We never see or store your card, UPI, or bank details — those are handled entirely by Razorpay.</li>
+<li><strong>Purchase &amp; entitlement records</strong> — whether you've unlocked full access, which payment or code was used, and the resulting invoice (amount, coupon code if any, payment ID). We never see or store your card, UPI, or bank details — those are handled entirely by Razorpay.</li>
       <li><strong>Usage data</strong> — basic technical information (like browser type and general access logs) that Firebase and our hosting provider collect automatically to keep the Service running securely.</li>
       <li><strong>Cookies &amp; local storage</strong> — used for sign-in sessions, remembering that you've dismissed our cookie notice, and (see Section 4) potentially for advertising if we enable Google AdSense on this site.</li>
     </ul>
 
     <h2>2. How we use this information</h2>
     <ul>
-      <li>To let you sign in and keep your unlocked chapters tied to your account.</li>
-      <li>To verify payments, prevent a coupon or company code from being used more than once, and generate your invoice.</li>
+<li>To verify payments, prevent a coupon or company code from being used more than once, and generate your invoice.</li>
       <li>To keep the Service secure and diagnose issues.</li>
       <li>We do not sell your personal information, and we do not use it for purposes unrelated to running this Service.</li>
     </ul>
 
     <h2>3. Third-party services we use</h2>
     <ul>
-      <li><strong>Google Firebase</strong> (Authentication, Firestore database, Cloud Functions) — hosts your account link and entitlement records.</li>
-      <li><strong>Razorpay</strong> — processes payments. Razorpay's own privacy policy governs any payment data you give them directly.</li>
-      <li><strong>Google Fonts</strong> — this site loads fonts from Google's servers, which involves your browser making a request to Google.</li>
+      <li><strong>Google Firebase</strong> (Firestore database) — stores and serves chapter mind map content.</li>
+<li><strong>Google Fonts</strong> — this site loads fonts from Google's servers, which involves your browser making a request to Google.</li>
       <li><strong>Google AdSense</strong> — we may show Google-served ads on this site to help keep it free. See Section 4 for what that means for cookies.</li>
     </ul>
 
@@ -72,7 +69,7 @@
     <p>This Service is intended for students preparing for NEET UG and JEE Main and is not directed at children under 13. We do not knowingly collect personal information from children under 13. If you believe a child has provided us information, contact us and we'll remove it.</p>
 
     <h2>6. Data retention &amp; security</h2>
-    <p>Your account and purchase records are retained for as long as your account is active, so your unlocked chapters stay unlocked. Access to this data is restricted through Firebase security rules — entitlement and payment records can only be written by our server-side functions, never directly by a browser.</p>
+    <p>Chapter mind map content is stored in Firebase Firestore. Access is governed by the database security rules.</p>
 
     <h2>7. Your choices</h2>
     <p>You can stop using the Service at any time. To request access to, correction of, or deletion of your personal data, contact us using the details in Section 9.</p>
