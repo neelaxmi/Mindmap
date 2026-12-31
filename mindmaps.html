@@ -8,9 +8,9 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
 
-<script src="https://checkout.razorpay.com/v1/checkout.js"></script>
 
-    <meta name="description" content="Neelaxmi The Helper: Official website for free NEET UG & JEE Main study materials, Unacademy DPP, modules, and powerful quiz centers. Join Neelaxmi The Union for daily updates and practice papers.">
+
+    <meta name="description" content="Free visual mind maps for every available NCERT chapter. No payment or subscription required.">
     <link rel="canonical" href="https://classupdates.netlify.app/">
 
     
@@ -918,119 +918,6 @@
 </div>
 
 
-<div class="modal-overlay" id="paywallOverlay">
-  <div class="modal-box paywall-box" role="dialog" aria-modal="true" aria-labelledby="pwHeading">
-    <div class="modal-top">
-      <div class="modal-top-titles">
-        <div class="titles-text">
-          <h2 id="pwHeading">Unlock full access</h2>
-        </div>
-      </div>
-      <div class="modal-top-actions">
-        <button class="icon-btn" id="pwCloseBtn" aria-label="Close">
-          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
-        </button>
-      </div>
-    </div>
-    <div class="pw-body">
-      <div class="pw-chapter-chip" id="pwChapterName">Chapter</div>
-
-      <div class="pw-price-card">
-        <div class="pw-price-top">
-          <div class="pw-price-label">One-time payment</div>
-          <span class="pw-price-tag">Unlocks every chapter</span>
-        </div>
-        <div class="pw-price-row">
-          <span class="pw-price-final" id="pwFinalPrice">₹—</span>
-          <span class="pw-price-original" id="pwOriginalPrice" style="display:none;"></span>
-        </div>
-        <div class="pw-savings" id="pwSavings" style="display:none;"></div>
-      </div>
-
-      <ul class="pw-benefits">
-        <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Every chapter's full mind map, unlocked</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>One-time payment — no recurring charges</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Access anytime, on any device</li>
-      </ul>
-
-      <div id="pwSignInGate" class="pw-signin-gate" style="display:none;">
-        Sign in to apply a code or pay for access.
-        <div><button class="text-btn" id="pwSignInBtn">Sign in with Google</button></div>
-      </div>
-
-      <div id="pwUnlockForms">
-        <div class="pw-section-label">Apply a coupon</div>
-        <div class="pw-input-row pw-input-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41L11 3.83A2 2 0 0 0 9.5 3H4a1 1 0 0 0-1 1v5.5a2 2 0 0 0 .83 1.5l9.58 9.59a2 2 0 0 0 2.83 0l4.35-4.35a2 2 0 0 0 0-2.83z"/><circle cx="7" cy="7.5" r="1"/></svg>
-          <input type="text" id="pwCouponInput" placeholder="e.g. NEET50" autocomplete="off" />
-          <button id="pwCouponApplyBtn">Apply</button>
-        </div>
-        <div class="pw-msg" id="pwCouponMsg"></div>
-
-        <button class="pw-pay-btn" id="pwPayBtn">
-          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
-          Pay &amp; unlock now
-        </button>
-        <div class="pw-trust-row">
-          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
-          Secure checkout · payments processed by Razorpay
-        </div>
-
-        <div class="pw-divider">or unlock with a code</div>
-
-        <div class="pw-section-label">Company / institution code</div>
-        <div class="pw-input-row pw-input-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 9h1m4 0h1m-6 4h1m4 0h1m-6 4h1m4 0h1"/></svg>
-          <input type="text" id="pwCompanyCodeInput" placeholder="Enter your code" autocomplete="off" />
-          <button id="pwRedeemBtn">Redeem</button>
-        </div>
-        <div class="pw-msg" id="pwCompanyMsg"></div>
-      </div>
-
-      <div class="pw-refund-note">
-        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 8v4M12 16h.01"/></svg>
-        <div><strong>Strict No Return / No Refund Policy.</strong> All payments for premium chapter access are final. Once access is unlocked, NEELAXMI does not offer refunds, exchanges, or reversals for any reason, including change of mind, exam date changes, or partial use.</div>
-      </div>
-    </div>
-  </div>
-</div>
-
-
-<div class="modal-overlay" id="invoiceOverlay">
-  <div class="modal-box invoice-box" role="dialog" aria-modal="true" aria-labelledby="invHeading">
-    <div class="modal-top">
-      <div class="modal-top-titles">
-        <div class="titles-text"><h2 id="invHeading">Invoice</h2></div>
-      </div>
-      <div class="modal-top-actions">
-        <button class="icon-btn" id="invCloseBtn" aria-label="Close">
-          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
-        </button>
-      </div>
-    </div>
-    <div class="invoice-body">
-      <div class="invoice-success">
-        <div class="success-badge">
-          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
-        </div>
-        <div>
-          <span class="success-text">Access unlocked</span>
-          <span class="success-sub">You're all set — every chapter is now open</span>
-        </div>
-      </div>
-      <div class="invoice-meta" id="invMeta">Invoice —</div>
-      <table class="invoice-table" id="invTable"></table>
-      <div class="invoice-footer-note">
-        <strong>Strict No Return / No Refund Policy.</strong> This purchase is final and non-refundable. Keep this invoice for your records — NEELAXMI does not reissue access on lost invoices without matching payment proof.
-      </div>
-      <div class="invoice-actions">
-        <button class="text-btn" id="invPrintBtn">Print / Save PDF</button>
-        <button class="text-btn primary" id="invContinueBtn">Continue to chapter</button>
-      </div>
-    </div>
-  </div>
-</div>
-
 <script type="module">
 const FIREBASE_CONFIG = {
     apiKey: "AIzaSyC7lbEg1353VSgtFOYmYLPmRTO99Gpunxo",
@@ -1044,7 +931,7 @@ const FIREBASE_CONFIG = {
 };
 const CHAPTERS_COLLECTION = "mindmapChapters";
 const CHAPTER_CONTENT_COLLECTION = "mindmapChapterContent";
-const PRICING_DOC = "config/pricing";
+
 const FIREBASE_IS_CONFIGURED = FIREBASE_CONFIG.apiKey !== "YOUR_API_KEY";
 const DEMO_CHAPTERS = [];
 
@@ -1121,329 +1008,6 @@ const toastEl = document.getElementById("toast");
 let currentShareChapter = null;
 let toastTimer = null;
 const authArea = document.getElementById("authArea");
-
-const paywallOverlay = document.getElementById("paywallOverlay");
-const pwCloseBtn = document.getElementById("pwCloseBtn");
-const pwChapterName = document.getElementById("pwChapterName");
-const pwFinalPrice = document.getElementById("pwFinalPrice");
-const pwOriginalPrice = document.getElementById("pwOriginalPrice");
-const pwSavings = document.getElementById("pwSavings");
-const pwSignInGate = document.getElementById("pwSignInGate");
-const pwSignInBtn = document.getElementById("pwSignInBtn");
-const pwUnlockForms = document.getElementById("pwUnlockForms");
-const pwCouponInput = document.getElementById("pwCouponInput");
-const pwCouponApplyBtn = document.getElementById("pwCouponApplyBtn");
-const pwCouponMsg = document.getElementById("pwCouponMsg");
-const pwPayBtn = document.getElementById("pwPayBtn");
-const pwCompanyCodeInput = document.getElementById("pwCompanyCodeInput");
-const pwRedeemBtn = document.getElementById("pwRedeemBtn");
-const pwCompanyMsg = document.getElementById("pwCompanyMsg");
-
-const invoiceOverlay = document.getElementById("invoiceOverlay");
-const invCloseBtn = document.getElementById("invCloseBtn");
-const invMeta = document.getElementById("invMeta");
-const invTable = document.getElementById("invTable");
-const invPrintBtn = document.getElementById("invPrintBtn");
-const invContinueBtn = document.getElementById("invContinueBtn");
-
-let currentUser = null;          // Firebase Auth user, or null when signed out
-let isEnrolled = false;          // true once purchases/{uid}.enrolled === true
-let unsubPurchaseListener = null;
-let pendingChapter = null;       // chapter the user was trying to open when the paywall appeared
-let basePriceRupees = null;      // fetched once from config/pricing
-let appliedCoupon = null;        // { code, previewFinalRupees } from the last successful validateCoupon call
-
-function rupees(paise) {
-  return "₹" + Math.round(paise / 100).toLocaleString("en-IN");
-}
-
-function setMsg(el, text, ok) {
-  el.textContent = text;
-  el.classList.remove("ok", "err");
-  el.classList.add(ok ? "ok" : "err", "show");
-}
-function clearMsg(el) {
-  el.classList.remove("show", "ok", "err");
-  el.textContent = "";
-}
-
-async function callFunction(name, data) {
-  if (!functionsInstance) throw new Error("not-configured");
-  const fn = httpsCallableFn(functionsInstance, name);
-  const res = await fn(data || {});
-  return res.data;
-}
-
-function renderAuthArea() {
-  if (!currentUser) {
-    authArea.innerHTML = `<button class="text-btn" id="signInBtn">Sign in</button>`;
-    document.getElementById("signInBtn").addEventListener("click", handleSignIn);
-    return;
-  }
-  const photo = currentUser.photoURL
-    ? `<img src="${currentUser.photoURL}" alt="" />`
-    : "";
-  authArea.innerHTML = `
-    <div class="user-chip">
-      ${photo}
-      <span class="user-email">${currentUser.displayName || currentUser.email || "Signed in"}</span>
-      <button id="signOutBtn">Sign out</button>
-    </div>`;
-  document.getElementById("signOutBtn").addEventListener("click", handleSignOut);
-}
-
-async function handleSignIn() {
-  if (!auth) { showToast("Sign-in isn't available right now."); return; }
-  try {
-    const provider = new authFns.GoogleAuthProvider();
-    await authFns.signInWithPopup(auth, provider);
-  } catch (e) {
-    if (e && e.code === "auth/popup-closed-by-user") return;
-    console.warn("Sign-in failed", e);
-    showToast("Sign-in failed. Please try again.");
-  }
-}
-async function handleSignOut() {
-  if (!auth) return;
-  await authFns.signOut(auth);
-}
-
-function watchPurchaseState(uid) {
-  if (unsubPurchaseListener) { unsubPurchaseListener(); unsubPurchaseListener = null; }
-  if (!uid) { isEnrolled = false; return; }
-  const ref = docFn(db, "purchases", uid);
-  unsubPurchaseListener = onSnapshotFn(ref, (snap) => {
-    const wasEnrolled = isEnrolled;
-    isEnrolled = snap.exists() && snap.data().enrolled === true;
-    if (isEnrolled && !wasEnrolled) {
-      renderGrid();
-      if (paywallOverlay.classList.contains("open") && pendingChapter) {
-        closePaywall();
-        openMindmap(pendingChapter);
-      }
-    } else if (!isEnrolled && wasEnrolled) {
-      renderGrid();
-    }
-  }, (err) => console.warn("purchase listener error", err));
-}
-
-function initAuthListener() {
-  if (!auth) return;
-  authFns.onAuthStateChanged(auth, (user) => {
-    currentUser = user;
-    renderAuthArea();
-    watchPurchaseState(user ? user.uid : null);
-    updatePaywallSignInGate();
-  });
-}
-
-async function loadBasePrice() {
-  if (!db) return;
-  try {
-    const [collectionPath, docId] = PRICING_DOC.split("/");
-    const snap = await getDocFn(docFn(db, collectionPath, docId));
-    if (snap.exists() && typeof snap.data().amount === "number") {
-      basePriceRupees = Math.round(snap.data().amount / 100);
-    }
-  } catch (e) {
-    console.warn("Could not load pricing config", e);
-  }
-}
-
-function renderPriceCard() {
-  if (basePriceRupees == null) { pwFinalPrice.textContent = "₹—"; return; }
-  if (appliedCoupon) {
-    pwFinalPrice.textContent = "₹" + appliedCoupon.previewFinalRupees.toLocaleString("en-IN");
-    pwOriginalPrice.textContent = "₹" + basePriceRupees.toLocaleString("en-IN");
-    pwOriginalPrice.style.display = "";
-    const saved = basePriceRupees - appliedCoupon.previewFinalRupees;
-    pwSavings.style.display = saved > 0 ? "" : "none";
-    pwSavings.textContent = saved > 0 ? `Coupon "${appliedCoupon.code}" applied — you save ₹${saved.toLocaleString("en-IN")}` : "";
-  } else {
-    pwFinalPrice.textContent = "₹" + basePriceRupees.toLocaleString("en-IN");
-    pwOriginalPrice.style.display = "none";
-    pwSavings.style.display = "none";
-  }
-}
-
-function updatePaywallSignInGate() {
-  const signedIn = !!currentUser;
-  pwSignInGate.style.display = signedIn ? "none" : "";
-  pwUnlockForms.style.display = signedIn ? "" : "none";
-}
-
-function openPaywall(chapter) {
-  pendingChapter = chapter;
-  appliedCoupon = null;
-  clearMsg(pwCouponMsg);
-  clearMsg(pwCompanyMsg);
-  pwCouponInput.value = "";
-  pwCompanyCodeInput.value = "";
-  pwChapterName.textContent = `Unlocking: ${chapter.chapterName}`;
-  updatePaywallSignInGate();
-  renderPriceCard();
-  paywallOverlay.classList.add("open");
-  document.body.style.overflow = "hidden";
-  if (basePriceRupees == null) loadBasePrice().then(renderPriceCard);
-}
-function closePaywall() {
-  paywallOverlay.classList.remove("open");
-  document.body.style.overflow = "";
-}
-pwCloseBtn.addEventListener("click", closePaywall);
-paywallOverlay.addEventListener("click", (e) => { if (e.target === paywallOverlay) closePaywall(); });
-pwSignInBtn.addEventListener("click", handleSignIn);
-
-pwCouponApplyBtn.addEventListener("click", async () => {
-  const code = pwCouponInput.value.trim().toUpperCase();
-  if (!code) return;
-  clearMsg(pwCouponMsg);
-  pwCouponApplyBtn.disabled = true;
-  pwCouponApplyBtn.textContent = "Checking…";
-  try {
-    const result = await callFunction("validateCoupon", { code });
-    if (result && result.valid) {
-      appliedCoupon = { code, previewFinalRupees: Math.round(result.finalAmount / 100) };
-      renderPriceCard();
-      setMsg(pwCouponMsg, `"${code}" applied.`, true);
-    } else {
-      appliedCoupon = null;
-      renderPriceCard();
-      setMsg(pwCouponMsg, (result && result.reason) || "That code isn't valid.", false);
-    }
-  } catch (e) {
-    console.warn("Coupon check failed", e);
-    setMsg(pwCouponMsg, "Couldn't check that code — please try again.", false);
-  } finally {
-    pwCouponApplyBtn.disabled = false;
-    pwCouponApplyBtn.textContent = "Apply";
-  }
-});
-
-pwRedeemBtn.addEventListener("click", async () => {
-  const code = pwCompanyCodeInput.value.trim();
-  if (!code) return;
-  if (!currentUser) { updatePaywallSignInGate(); return; }
-  clearMsg(pwCompanyMsg);
-  pwRedeemBtn.disabled = true;
-  pwRedeemBtn.textContent = "Checking…";
-  try {
-    const codeRef = docFn(db, "companyCodes", code);
-    await runTransactionFn(db, async (tx) => {
-      const snap = await tx.get(codeRef);
-      if (!snap.exists()) throw new Error("invalid-code");
-      const data = snap.data();
-      if (data.consumed === true) throw new Error("already-used");
-      if (data.expiresAt && typeof data.expiresAt.toMillis === "function" && data.expiresAt.toMillis() < Date.now()) {
-        throw new Error("expired-code");
-      }
-      tx.update(codeRef, {
-        consumed: true,
-        consumedBy: currentUser.uid,
-        consumedAt: serverTimestampFn(),
-      });
-    });
-    setMsg(pwCompanyMsg, "Code accepted — unlocking your access…", true);
-  } catch (e) {
-    const map = {
-      "invalid-code": "That code isn't recognized.",
-      "already-used": "That code has already been used.",
-      "expired-code": "That code has expired.",
-    };
-    setMsg(pwCompanyMsg, map[e.message] || "Firestore denied that code — please double-check it.", false);
-  } finally {
-    pwRedeemBtn.disabled = false;
-    pwRedeemBtn.textContent = "Redeem";
-  }
-});
-
-let lastInvoice = null;
-
-pwPayBtn.addEventListener("click", async () => {
-  if (!currentUser) { updatePaywallSignInGate(); return; }
-  pwPayBtn.disabled = true;
-  const originalLabel = pwPayBtn.innerHTML;
-  pwPayBtn.innerHTML = "Preparing checkout…";
-  try {
-    const order = await callFunction("createOrder", { code: appliedCoupon ? appliedCoupon.code : null });
-    const rzp = new window.Razorpay({
-      key: order.keyId,
-      amount: order.amount,
-      currency: order.currency,
-      name: "NEELAXMI",
-      description: "Full chapter access — all mindmaps",
-      order_id: order.orderId,
-      prefill: {
-        name: currentUser.displayName || "",
-        email: currentUser.email || "",
-      },
-      theme: { color: "#12786F" },
-      modal: {
-        confirm_close: true,
-        ondismiss: function () {
-          pwPayBtn.disabled = false;
-          pwPayBtn.innerHTML = originalLabel;
-        },
-      },
-      handler: async function (response) {
-        try {
-          pwPayBtn.innerHTML = "Confirming payment…";
-          const result = await callFunction("verifyPayment", {
-            razorpay_order_id: response.razorpay_order_id,
-            razorpay_payment_id: response.razorpay_payment_id,
-            razorpay_signature: response.razorpay_signature,
-            couponCode: appliedCoupon ? appliedCoupon.code : null,
-          });
-          lastInvoice = result.invoice;
-          closePaywall();
-          showInvoice(result.invoice);
-        } catch (e) {
-          console.warn("Payment verification failed", e);
-          showToast("We couldn't confirm that payment. Contact support with your payment ID.");
-        } finally {
-          pwPayBtn.disabled = false;
-          pwPayBtn.innerHTML = originalLabel;
-        }
-      },
-    });
-    rzp.on("payment.failed", function (resp) {
-      showToast((resp.error && resp.error.description) || "Payment failed. Please try again.");
-      pwPayBtn.disabled = false;
-      pwPayBtn.innerHTML = originalLabel;
-    });
-    rzp.open();
-  } catch (e) {
-    console.warn("Could not start checkout", e);
-    showToast("Couldn't start checkout — please try again in a moment.");
-    pwPayBtn.disabled = false;
-    pwPayBtn.innerHTML = originalLabel;
-  }
-});
-
-function showInvoice(inv) {
-  invMeta.textContent = `Invoice ${inv.invoiceNumber} · ${new Date(inv.issuedAtMillis || Date.now()).toLocaleDateString("en-IN")}`;
-  const rows = [
-    ["Item", "Full chapter access — NEELAXMI mindmaps"],
-    ["Billed to", inv.buyerEmail || "—"],
-    ["Payment method", inv.method === "companyCode" ? "Company code" : "Razorpay"],
-  ];
-  if (inv.paymentId) rows.push(["Payment ID", inv.paymentId]);
-  if (inv.couponCode) rows.push(["Coupon", inv.couponCode]);
-  rows.push(["Base price", rupees(inv.baseAmount)]);
-  if (inv.discountAmount > 0) rows.push(["Discount", "−" + rupees(inv.discountAmount)]);
-  invTable.innerHTML = rows.map(([k, v]) => `<tr><td>${k}</td><td>${v}</td></tr>`).join("")
-    + `<tr class="total"><td>Total paid</td><td>${rupees(inv.finalAmount)}</td></tr>`;
-  invoiceOverlay.classList.add("open");
-  document.body.style.overflow = "hidden";
-}
-invCloseBtn.addEventListener("click", () => { invoiceOverlay.classList.remove("open"); document.body.style.overflow = ""; });
-invoiceOverlay.addEventListener("click", (e) => { if (e.target === invoiceOverlay) { invoiceOverlay.classList.remove("open"); document.body.style.overflow = ""; } });
-invPrintBtn.addEventListener("click", () => window.print());
-invContinueBtn.addEventListener("click", () => {
-  invoiceOverlay.classList.remove("open");
-  document.body.style.overflow = "";
-  if (pendingChapter) openMindmap(pendingChapter);
-});
 
 function showToast(msg) {
   toastEl.innerHTML = `<svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>${msg}`;
@@ -1559,23 +1123,21 @@ function renderGrid() {
 
   filtered.forEach((chapter, index) => {
     const card = document.createElement("button");
-    const locked = !chapter.isFree && !isEnrolled;
+    const locked = false;
     card.className = "chapter-card" + (locked ? " locked" : "");
     const iconHtml = chapter.icon
       ? (/^https?:\/\//.test(chapter.icon)
           ? `<img src="${chapter.icon}" alt="" loading="lazy" />`
           : chapter.icon)
       : `<img src="/pictures /neelaxmi.png" alt="NEELAXMI" loading="lazy" />`;
-    const tierBadge = chapter.isFree
-      ? `<span class="badge free">Free</span>`
-      : `<span class="badge premium">Premium</span>`;
+    const tierBadge = `<span class="badge free">Free</span>`;
     const footerHtml = locked
       ? `<div class="lock-chip">
            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
            Unlock to view
          </div>`
       : `<div class="open-hint">
-           ${chapter.isFree ? "Start free" : "View mindmap"}
+           Open mindmap
            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
          </div>`;
     card.innerHTML = `
@@ -2051,11 +1613,7 @@ expandAllBtnTop.addEventListener("click", expandAll);
 collapseAllBtnTop.addEventListener("click", collapseAll);
 
 function handleChapterOpen(chapter) {
-  if (chapter.isFree || isEnrolled) {
-    openMindmap(chapter);
-  } else {
-    openPaywall(chapter);
-  }
+  openMindmap(chapter);
 }
 
 async function openMindmap(chapter) {
@@ -2104,11 +1662,7 @@ async function openMindmap(chapter) {
   if (!tree) {
     mmLoading.style.display = "none";
     closeMindmap();
-    if (!chapter.isFree && !isEnrolled) {
-      openPaywall(chapter);
-    } else {
-      showToast("Couldn't load this chapter. Please try again.");
-    }
+    showToast("Couldn\x27t load this chapter. Please try again.");
     return;
   }
 
@@ -2144,8 +1698,7 @@ searchFilter.addEventListener("input", renderGrid);
   if (yearEl) yearEl.textContent = new Date().getFullYear();
 
   allChapters = await loadChapters();
-  initAuthListener();
-  loadBasePrice();
+  
   gridState.remove();
   if (allChapters.length === 0) {
     grid.innerHTML = `<div class="state-msg">No chapters have been added yet. Check back soon.</div>`;
